@@ -411,3 +411,10 @@ button:focus-visible, video:focus-visible { outline: 3px solid white; outline-of
   margin: 1rem 0;
   border: 0;
 }
+/* Keep the homepage banner proportional on everyone's devices. */
+.home-banner {
+  display: block;
+  width: 100%;
+  height: auto;
+  margin-bottom: 1.5rem;
+}
