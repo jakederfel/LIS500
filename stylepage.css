@@ -414,7 +414,9 @@ button:focus-visible, video:focus-visible { outline: 3px solid white; outline-of
 /* Keep the homepage banner proportional on everyone's devices. */
 .home-banner {
   display: block;
-  width: 100%;
+  width: auto;
+  max-width: 100%;
   height: auto;
-  margin-bottom: 1.5rem;
+  max-height: min(150px, 20vh);
+  margin-bottom: 1rem;
 }
